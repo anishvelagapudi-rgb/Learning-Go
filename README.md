@@ -42,3 +42,18 @@ Since then, I've borrowed this for when I teach other people how to code.
 Usually, we do this in Python or NodeJS though.
 
 Since I want to do this in Go, the goal is to serve this as a small web-api.
+
+
+
+## After intial commit:
+- The documentation sucks. (I kinda wish they just made a man page for it)
+It took me a second to figure out how to build hello.go into hello.exe instead of just hello
+
+- fmt means format. it is the library for IO stuff in GoLang
+
+--> Command Line args: https://go.dev/play/p/44uyYt_TRl
+
+--> Cool video to watch: https://www.youtube.com/watch?v=446E-r0rXHI
+
+- The video taught me that Go does type inference. Really surprised me that a language this relatively low level does that. To be fair, I haven't seen much.
+
