@@ -57,3 +57,11 @@ It took me a second to figure out how to build hello.go into hello.exe instead o
 
 - The video taught me that Go does type inference. Really surprised me that a language this relatively low level does that. To be fair, I haven't seen much.
 
+
+- Go has something called a slice. Instead of an array AND you dont need paranthesis for if statements
+
+- useful resource for the HTTP server: https://gobyexample.com/http-servers
+I asked Claude why w (the ResponseWriter object) was needed. ResponseWriter is just an interface so you can swap it out with ResponseRecorder as well when you run tests
+It is kinda like Flask just returning something. The print statement is just writing the body text into the response
+
+- nil is Go's version of null

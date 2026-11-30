@@ -11,4 +11,6 @@ func main() {
 	argsWithoutProg := os.Args[1:]
 	fmt.Println(argsWithoutProg)
 
+	fmt.Printf("Type: %T\n", os.Args)
+
 }
