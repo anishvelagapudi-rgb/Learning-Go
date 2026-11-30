@@ -1,7 +1,7 @@
-#Just a quick learning project for Go. 
+# Just a quick learning project for Go. 
 
 
-##My understanding at the start of this: 
+## My understanding at the start of this: 
 All programming languages are just different levels of abstraction. 
 In theory, you could just write out the 1s and 0s, but that gets annoying. 
 
@@ -22,7 +22,7 @@ In my head, I put tools like Claude Code a level higher, where you can speak in 
 
 
 
-##Unlike Java ...
+## Unlike Java ...
 Go just abstracts out different things.
 
 It is a balance between being simple and readable
