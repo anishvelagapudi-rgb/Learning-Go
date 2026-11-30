@@ -1,0 +1,44 @@
+#Just a quick learning project for Go. 
+
+
+##My understanding at the start of this: 
+All programming languages are just different levels of abstraction. 
+In theory, you could just write out the 1s and 0s, but that gets annoying. 
+
+So it makes sense to abstract out and that is where assembly comes in.
+But assembly can get annoying as well so it makes sense to abstract up to C++. 
+It makes it easier to manage memory but still gives you a lot of control. 
+
+But not everyone needs that level of control. And there is no garbage collection and all.
+So languages like Java exist. In my head, this is the point of abstraction where Go exists.
+Roughly near Java but still lower-level because it doesn't need a runtime. 
+It is compiled and not interpretted.
+
+I'd guess that a level above is Python, which is a lot more beginner friendly. 
+However, it makes a lot of assumptions and is slow. Which makes sense, cuz a lot people use libraries written in C (with some parts written in Python and C++)
+
+In my head, I put tools like Claude Code a level higher, where you can speak in english and that input is converted down to code. In a sense, it is kind of like an interpreter.
+
+
+
+
+##Unlike Java ...
+Go just abstracts out different things.
+
+It is a balance between being simple and readable
+AND 
+being multi-threaded and compiling fast.
+
+
+
+
+The goal with this is to build a simple change counter program. 
+I've had teachers use this to teach me to 
+- debug Code
+- handle errors, handle edge cases, AND to prevent a program crashing
+(Credits to Brian Sea here)
+
+Since then, I've borrowed this for when I teach other people how to code. 
+Usually, we do this in Python or NodeJS though.
+
+Since I want to do this in Go, the goal is to serve this as a small web-api.
